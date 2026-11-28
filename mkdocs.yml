@@ -1,0 +1,213 @@
+site_name: Java 后端学习手册
+site_description: 面向 Java 后端工程师的逐周学习手册与知识库
+site_author: rendongping
+site_url: https://backend.rendongping.com
+
+docs_dir: Java
+site_dir: site
+
+repo_name: backend
+repo_url: https://gitee.com/pingi/backend
+
+nav:
+  - 首页: index.md
+  - 学习规划: Java后端学习规划.md
+  - 阅读指南: 手册/00-阅读指南.md
+  - 第1卷 · 语言基础:
+      - 手册/第1卷-语言基础/00-本卷导读.md
+      - 手册/第1卷-语言基础/01-Java是什么.md
+      - 手册/第1卷-语言基础/02-变量与类型.md
+      - 手册/第1卷-语言基础/03-运算符与类型转换.md
+      - 手册/第1卷-语言基础/04-流程控制.md
+      - 手册/第1卷-语言基础/05-数组.md
+      - 手册/第1卷-语言基础/06-方法与递归.md
+      - 手册/第1卷-语言基础/07-本卷通关与易错点总表.md
+  - 第2卷 · 面向对象与常用类:
+      - 手册/第2卷-面向对象与常用类/00-本卷导读.md
+      - 手册/第2卷-面向对象与常用类/01-类与对象.md
+      - 手册/第2卷-面向对象与常用类/02-封装与访问控制.md
+      - 手册/第2卷-面向对象与常用类/03-继承与多态.md
+      - 手册/第2卷-面向对象与常用类/04-抽象类与接口.md
+      - 手册/第2卷-面向对象与常用类/05-Object契约.md
+      - 手册/第2卷-面向对象与常用类/06-字符串不可变性与常量池.md
+      - 手册/第2卷-面向对象与常用类/07-StringBuilder与文本块.md
+      - 手册/第2卷-面向对象与常用类/08-Record与不可变数据.md
+      - 手册/第2卷-面向对象与常用类/09-日期时间API.md
+      - 手册/第2卷-面向对象与常用类/10-BigDecimal与金额计算.md
+      - 手册/第2卷-面向对象与常用类/11-异常体系与业务异常设计.md
+      - 手册/第2卷-面向对象与常用类/12-本卷通关与易错点总表.md
+  - 第3卷 · 集合与泛型:
+      - 手册/第3卷-集合与泛型/00-本卷导读.md
+      - 手册/第3卷-集合与泛型/01-集合全景与选型决策树.md
+      - 手册/第3卷-集合与泛型/02-ArrayList与LinkedList.md
+      - 手册/第3卷-集合与泛型/03-HashMap完全解析.md
+      - 手册/第3卷-集合与泛型/04-ConcurrentHashMap.md
+      - 手册/第3卷-集合与泛型/05-LinkedHashMap与LRU.md
+      - 手册/第3卷-集合与泛型/06-TreeMap与Comparator.md
+      - 手册/第3卷-集合与泛型/07-Set家族与去重原理.md
+      - 手册/第3卷-集合与泛型/08-迭代器与ConcurrentModificationException.md
+      - 手册/第3卷-集合与泛型/09-泛型擦除通配符PECS桥接方法.md
+      - 手册/第3卷-集合与泛型/10-集合最佳实践.md
+      - 手册/第3卷-集合与泛型/11-本卷通关与易错点总表.md
+  - 第4卷 · 函数式与Stream:
+      - 手册/第4卷-函数式与Stream/00-本卷导读.md
+      - 手册/第4卷-函数式与Stream/01-函数式接口全景.md
+      - 手册/第4卷-函数式与Stream/02-Lambda与变量捕获.md
+      - 手册/第4卷-函数式与Stream/03-方法引用.md
+      - 手册/第4卷-函数式与Stream/04-Stream创建与惰性求值.md
+      - 手册/第4卷-函数式与Stream/05-中间操作详解.md
+      - 手册/第4卷-函数式与Stream/06-终止操作与Collectors.md
+      - 手册/第4卷-函数式与Stream/07-并行流.md
+      - 手册/第4卷-函数式与Stream/08-Optional.md
+      - 手册/第4卷-函数式与Stream/09-JDK21语言新特性汇总.md
+      - 手册/第4卷-函数式与Stream/10-本卷通关与易错点总表.md
+  - 第5卷 · 并发编程:
+      - 手册/第5卷-并发编程/00-本卷导读.md
+      - 手册/第5卷-并发编程/01-并发基础与核心概念.md
+      - 手册/第5卷-并发编程/02-线程创建与生命周期.md
+      - 手册/第5卷-并发编程/03-线程安全三大特性.md
+      - 手册/第5卷-并发编程/04-synchronized与锁升级.md
+      - 手册/第5卷-并发编程/05-volatile.md
+      - 手册/第5卷-并发编程/06-JMM与happens-before.md
+      - 手册/第5卷-并发编程/07-ReentrantLock与AQS.md
+      - 手册/第5卷-并发编程/08-线程池完全解析.md
+      - 手册/第5卷-并发编程/09-并发工具类.md
+      - 手册/第5卷-并发编程/10-原子类与CAS.md
+      - 手册/第5卷-并发编程/11-ThreadLocal.md
+      - 手册/第5卷-并发编程/12-死锁.md
+      - 手册/第5卷-并发编程/13-虚拟线程.md
+      - 手册/第5卷-并发编程/14-并发陷阱清单.md
+      - 手册/第5卷-并发编程/15-本卷通关与易错点总表.md
+  - 第6卷 · JVM与性能:
+      - 手册/第6卷-JVM与性能/00-本卷导读.md
+      - 手册/第6卷-JVM与性能/01-类加载机制与双亲委派.md
+      - 手册/第6卷-JVM与性能/02-运行时数据区.md
+      - 手册/第6卷-JVM与性能/03-对象创建与内存布局.md
+      - 手册/第6卷-JVM与性能/04-垃圾回收算法与分代理论.md
+      - 手册/第6卷-JVM与性能/05-垃圾收集器全景.md
+      - 手册/第6卷-JVM与性能/06-GC日志与停顿分析.md
+      - 手册/第6卷-JVM与性能/07-JVM参数速查与调优.md
+      - 手册/第6卷-JVM与性能/08-性能诊断工具与线上排查.md
+      - 手册/第6卷-JVM与性能/09-本卷通关与易错点总表.md
+  - 第7卷 · 数据库:
+      - 手册/第7卷-数据库/00-本卷导读.md
+      - 手册/第7卷-数据库/01-体系结构与InnoDB存储引擎.md
+      - 手册/第7卷-数据库/02-数据类型与字符集选型.md
+      - 手册/第7卷-数据库/03-数据库设计与范式.md
+      - 手册/第7卷-数据库/04-B+树索引原理.md
+      - 手册/第7卷-数据库/05-索引失效与最左前缀.md
+      - 手册/第7卷-数据库/06-EXPLAIN与执行计划.md
+      - 手册/第7卷-数据库/07-事务与隔离级别.md
+      - 手册/第7卷-数据库/08-MVCC原理.md
+      - 手册/第7卷-数据库/09-锁与死锁.md
+      - 手册/第7卷-数据库/10-三大日志与两阶段提交.md
+      - 手册/第7卷-数据库/11-慢查询优化与分页优化.md
+      - 手册/第7卷-数据库/12-主从复制分库分表与高频实战.md
+      - 手册/第7卷-数据库/13-本卷通关与易错点总表.md
+  - 第8卷 · 持久层JDBC与MyBatis:
+      - 手册/第8卷-持久层JDBC与MyBatis/00-本卷导读.md
+      - 手册/第8卷-持久层JDBC与MyBatis/01-JDBC基础与调用链.md
+      - 手册/第8卷-持久层JDBC与MyBatis/02-连接池原理与调优.md
+      - 手册/第8卷-持久层JDBC与MyBatis/03-PreparedStatement与SQL注入.md
+      - 手册/第8卷-持久层JDBC与MyBatis/04-MyBatis架构与执行流程.md
+      - 手册/第8卷-持久层JDBC与MyBatis/05-一级缓存与二级缓存.md
+      - 手册/第8卷-持久层JDBC与MyBatis/06-动态SQL与ResultMap与批量.md
+      - 手册/第8卷-持久层JDBC与MyBatis/07-MyBatis-Plus实战.md
+      - 手册/第8卷-持久层JDBC与MyBatis/08-Spring事务与持久层整合.md
+      - 手册/第8卷-持久层JDBC与MyBatis/09-本卷通关与易错点总表.md
+  - 第9卷 · Web与Spring:
+      - 手册/第9卷-Web与Spring/00-本卷导读.md
+      - 手册/第9卷-Web与Spring/01-HTTP协议与Servlet规范.md
+      - 手册/第9卷-Web与Spring/02-Tomcat架构与请求处理.md
+      - 手册/第9卷-Web与Spring/03-Spring-IoC容器与Bean生命周期.md
+      - 手册/第9卷-Web与Spring/04-依赖注入与循环依赖.md
+      - 手册/第9卷-Web与Spring/05-AOP原理与代理.md
+      - 手册/第9卷-Web与Spring/06-Spring-MVC请求处理全链路.md
+      - 手册/第9卷-Web与Spring/07-参数绑定与返回值处理.md
+      - 手册/第9卷-Web与Spring/08-事务边界与全局异常处理.md
+      - 手册/第9卷-Web与Spring/09-拦截器过滤器与AOP执行顺序.md
+      - 手册/第9卷-Web与Spring/10-Spring-Boot自动配置与启动流程.md
+      - 手册/第9卷-Web与Spring/11-RESTful设计与接口规范.md
+      - 手册/第9卷-Web与Spring/12-参数校验与统一响应.md
+      - 手册/第9卷-Web与Spring/13-会话与认证鉴权.md
+      - 手册/第9卷-Web与Spring/14-接口幂等与限流.md
+      - 手册/第9卷-Web与Spring/15-本卷通关与易错点总表.md
+  - 第10卷 · 缓存与中间件:
+      - 手册/第10卷-缓存与中间件/00-本卷导读.md
+      - 手册/第10卷-缓存与中间件/01-Redis数据类型与场景.md
+      - 手册/第10卷-缓存与中间件/02-Redis线程模型与持久化.md
+      - 手册/第10卷-缓存与中间件/03-过期删除与内存淘汰.md
+      - 手册/第10卷-缓存与中间件/04-缓存三大问题.md
+      - 手册/第10卷-缓存与中间件/05-缓存与数据库一致性.md
+      - 手册/第10卷-缓存与中间件/06-分布式锁.md
+      - 手册/第10卷-缓存与中间件/07-消息队列.md
+      - 手册/第10卷-缓存与中间件/08-Nginx.md
+      - 手册/第10卷-缓存与中间件/09-Docker.md
+      - 手册/第10卷-缓存与中间件/10-微服务概念地图.md
+      - 手册/第10卷-缓存与中间件/11-分布式基础.md
+      - 手册/第10卷-缓存与中间件/12-本卷通关与易错点总表.md
+  - 附录:
+      - 手册/附录A-版本迁移对照表.md
+      - 手册/附录B-易错点总表.md
+      - 手册/附录C-面试追问索引.md
+      - 手册/附录D-速查手册.md
+
+theme:
+  name: material
+  language: zh
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: 切换深色模式
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: 切换浅色模式
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.tabs.link
+
+plugins:
+  - search
+  - awesome-pages
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/rendongping
+  extra:
+    generator: false
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.tabbed:
+      alternate_style: true
+  - tables
+  - toc:
+      permalink: true
+      toc_depth: 3
+
+extra_css:
+  - stylesheets/extra.css
+
+extra_javascript:
+  - javascripts/extra.js
