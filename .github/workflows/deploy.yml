@@ -9,9 +9,18 @@ on:
 
 permissions:
   contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
 
 jobs:
   deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
       - name: Checkout source
@@ -29,22 +38,16 @@ jobs:
       - name: Build site
         run: mkdocs build --strict
 
-      - name: Debug secret presence
-        env:
-          TOKEN_EXISTS: ${{ secrets.GH_PAGES_TOKEN != '' && 'yes' || 'no' }}
-        run: |
-          echo "GH_PAGES_TOKEN exists: $TOKEN_EXISTS"
-          if [ "$TOKEN_EXISTS" != "yes" ]; then
-            echo "ERROR: GH_PAGES_TOKEN secret is not set in this repository"
-            exit 1
-          fi
-
-      - name: Deploy to rendongping.github.io
-        uses: peaceiris/actions-gh-pages@v4
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
         with:
-          personal_token: ${{ secrets.GH_PAGES_TOKEN }}
-          external_repository: rendongping/rendongping.github.io
-          publish_branch: main
-          publish_dir: ./site
-          cname: backend.rendongping.com
-          commit_message: "Deploy from backend@${{ github.sha }}"
+          static_site_generator: mkdocs
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
