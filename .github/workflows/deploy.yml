@@ -38,11 +38,6 @@ jobs:
       - name: Build site
         run: mkdocs build --strict
 
-      - name: Setup Pages
-        uses: actions/configure-pages@v5
-        with:
-          static_site_generator: mkdocs
-
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
