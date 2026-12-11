@@ -2358,4 +2358,4 @@ createdAt:
 
 ---
 
-**下一章** → 第 10 章《`BigDecimal` 与金额计算》
+**下一章** → [第 10 章 · `BigDecimal` 与金额计算](10-BigDecimal与金额计算.md)

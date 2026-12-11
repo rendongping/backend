@@ -310,4 +310,4 @@ map.containsKey("a");   // 不会改变顺序（内部用 getNode 但不调 afte
 
 ---
 
-**下一章** → 第 6 章《`TreeMap` 与 `Comparator`》
+**下一章** → [第 6 章 · `TreeMap` 与 `Comparator`](06-TreeMap与Comparator.md)

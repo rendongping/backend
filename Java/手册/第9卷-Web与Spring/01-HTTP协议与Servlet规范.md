@@ -10,9 +10,9 @@
 
 | 问题 | 答不上就去看 |
 |---|---|
-| 1. TCP 三次握手、四次挥手 | 第 1 卷 网络基础 |
+| 1. TCP 三次握手、四次挥手 | [专题 B 第 2 章](../专题B-SQL与计算机基础/02-计算机网络.md) |
 | 2. 什么是「协议」 | —— |
-| 3. Java 的 `InputStream` / `OutputStream` | 第 1 卷 IO |
+| 3. Java 的 `InputStream` / `OutputStream` | [专题 A 第 5 章](../专题A-工程化与语言进阶/05-Java-IO与NIO.md) |
 
 ---
 
@@ -1145,4 +1145,4 @@ public boolean preHandle(HttpServletRequest req, HttpServletResponse resp, Objec
 
 ---
 
-**下一章** → 第 02 章《Tomcat 架构与请求处理》
+**下一章** → [第 2 章 · Tomcat 架构与请求处理](02-Tomcat架构与请求处理.md)

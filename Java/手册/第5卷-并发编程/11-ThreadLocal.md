@@ -648,4 +648,4 @@ Spring MVC 的 `RequestContextHolder` 内部用 `ThreadLocal`，**Spring 已经�
 
 ---
 
-**下一章** → 第 12 章《死锁》
+**下一章** → [第 12 章 · 死锁、活锁与线程饥饿](12-死锁.md)

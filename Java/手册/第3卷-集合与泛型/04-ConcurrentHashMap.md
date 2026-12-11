@@ -370,4 +370,4 @@ map.compute("a", (k, v) -> map.compute("b", (k2, v2) -> 1));  // 可能死锁
 
 ---
 
-**下一章** → 第 5 章《`LinkedHashMap` 与 LRU》
+**下一章** → [第 5 章 · `LinkedHashMap` 与 LRU](05-LinkedHashMap与LRU.md)

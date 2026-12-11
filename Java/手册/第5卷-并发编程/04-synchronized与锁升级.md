@@ -664,4 +664,4 @@ JDK 24 已修复此问题（JEP 491），但 JDK 21 上仍需注意。
 
 ---
 
-**下一章** → 第 5 章《`volatile`》
+**下一章** → [第 5 章 · volatile](05-volatile.md)

@@ -1268,4 +1268,4 @@ w.like(Order::getOrderNo, keyword);
 
 ---
 
-**下一章** → 第 08 章《Spring 事务与持久层整合》
+**下一章** → [第 8 章 · Spring 事务与持久层整合](08-Spring事务与持久层整合.md)

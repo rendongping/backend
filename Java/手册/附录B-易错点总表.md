@@ -55,7 +55,7 @@
 | 15 | 递归无终止条件 | `StackOverflowError` |
 | 16 | 方法重载选哪个 | 编译期按「静态类型」选，不是运行时类型 |
 | 17 | 可变参数传 `null` | `f((Object[]) null)` 与 `f((Object) null)` 不同 |
-| 18 | `try-with-resources` 顺序 | **逆序关闭**；`close()` 抛异常会「抑制」原异常 |
+| 18 | `try-with-resources` 顺序 | **逆序关闭**；若 `try` 中已有主要异常，`close()` 抛出的异常会被抑制并通过 `getSuppressed()` 附加到主要异常上 |
 | 19 | `finally` 里 `return` | **吞掉** try 里的异常和返回值 |
 | 20 | 受检异常被 `catch` 后忽略 | 至少记日志 |
 
@@ -76,7 +76,7 @@
 | 29 | 抽象类能有构造器吗 | **能**（给子类用），但不能 `new` |
 | 30 | 接口字段隐式 `public static final` | 不能有实例字段 |
 | 31 | `String` 拼接在循环里 | 用 `StringBuilder`（编译器只优化「单表达式」） |
-| 32 | `String.intern()` 滥用 | 会占 Metaspace / 常量池，可能 OOM |
+| 32 | `String.intern()` 滥用 | 字符串常量池中的 `String` 对象位于堆中；无限 intern 不同字符串会占用堆并增加 GC 压力 |
 | 33 | `substring` 在 JDK 6 内存泄漏 | JDK 7+ 已复制，但老代码要注意 |
 | 34 | 文本块缩进规则 | 以「最小公共缩进」为准，注意结尾 `"""` 位置 |
 | 35 | `Record` 是浅不可变 | 字段是引用类型时，内部仍可变 |

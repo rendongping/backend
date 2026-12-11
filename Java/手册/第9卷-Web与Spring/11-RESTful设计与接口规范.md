@@ -1311,4 +1311,4 @@ public class TraceIdAdvice implements ResponseBodyAdvice<Object> {
 
 ---
 
-**下一章** → 第 12 章《参数校验与统一响应》
+**下一章** → [第 12 章 · 参数校验与统一响应](12-参数校验与统一响应.md)

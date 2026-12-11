@@ -13,6 +13,9 @@ nav:
   - 首页: index.md
   - 学习规划: Java后端学习规划.md
   - 阅读指南: 手册/00-阅读指南.md
+  - 知识图谱: 知识图谱.md
+  - 思维导图: 思维导图.md
+  - 实验指南: 实验指南.md
   - 第1卷 · 语言基础:
       - 手册/第1卷-语言基础/00-本卷导读.md
       - 手册/第1卷-语言基础/01-Java是什么.md
@@ -61,6 +64,16 @@ nav:
       - 手册/第4卷-函数式与Stream/08-Optional.md
       - 手册/第4卷-函数式与Stream/09-JDK21语言新特性汇总.md
       - 手册/第4卷-函数式与Stream/10-本卷通关与易错点总表.md
+  - 专题A · 工程化与语言进阶:
+      - 手册/专题A-工程化与语言进阶/00-专题导读.md
+      - 手册/专题A-工程化与语言进阶/01-Maven与依赖管理.md
+      - 手册/专题A-工程化与语言进阶/02-Git与团队协作.md
+      - 手册/专题A-工程化与语言进阶/03-JUnit5与Mockito.md
+      - 手册/专题A-工程化与语言进阶/04-日志与编码规范.md
+      - 手册/专题A-工程化与语言进阶/05-Java-IO与NIO.md
+      - 手册/专题A-工程化与语言进阶/06-反射与注解.md
+      - 手册/专题A-工程化与语言进阶/07-设计模式.md
+      - 手册/专题A-工程化与语言进阶/08-专题通关.md
   - 第5卷 · 并发编程:
       - 手册/第5卷-并发编程/00-本卷导读.md
       - 手册/第5卷-并发编程/01-并发基础与核心概念.md
@@ -89,6 +102,12 @@ nav:
       - 手册/第6卷-JVM与性能/07-JVM参数速查与调优.md
       - 手册/第6卷-JVM与性能/08-性能诊断工具与线上排查.md
       - 手册/第6卷-JVM与性能/09-本卷通关与易错点总表.md
+  - 专题B · SQL与计算机基础:
+      - 手册/专题B-SQL与计算机基础/00-专题导读.md
+      - 手册/专题B-SQL与计算机基础/01-SQL基础.md
+      - 手册/专题B-SQL与计算机基础/02-计算机网络.md
+      - 手册/专题B-SQL与计算机基础/03-操作系统与Linux.md
+      - 手册/专题B-SQL与计算机基础/04-专题通关.md
   - 第7卷 · 数据库:
       - 手册/第7卷-数据库/00-本卷导读.md
       - 手册/第7卷-数据库/01-体系结构与InnoDB存储引擎.md
@@ -175,13 +194,16 @@ theme:
     - navigation.sections
     - navigation.expand
     - navigation.top
+    - navigation.footer
+    - navigation.tracking
     - search.suggest
     - search.highlight
     - content.code.copy
     - content.tabs.link
 
 plugins:
-  - search
+  - search:
+      jieba_dict_user: search_user_dict.txt
   - awesome-pages
 
 extra:

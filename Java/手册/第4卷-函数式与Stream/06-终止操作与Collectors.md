@@ -469,4 +469,4 @@ Map<String, Double> avg = users.stream().collect(Collectors.groupingBy(User::get
 
 ---
 
-**下一章** → 第 7 章《并行流》
+**下一章** → [第 7 章 · 并行流](07-并行流.md)

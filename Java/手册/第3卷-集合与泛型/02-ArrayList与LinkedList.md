@@ -380,4 +380,4 @@ for (int i = 0; i < list.size(); i++) {
 
 ---
 
-**下一章** → 第 3 章《`HashMap` 完全解析》
+**下一章** → [第 3 章 · HashMap 完全解析](03-HashMap完全解析.md)

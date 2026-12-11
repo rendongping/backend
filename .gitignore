@@ -1,10 +1,14 @@
 # MkDocs 构建产物
 site/
 
+# Java 构建产物
+target/
+
 # 本地部署临时目录
 .deploy/
 
 # Python
+.venv/
 __pycache__/
 *.pyc
 *.pyo

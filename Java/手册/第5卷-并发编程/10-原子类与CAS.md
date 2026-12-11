@@ -679,4 +679,4 @@ while (!cas(...)) {
 
 ---
 
-**下一章** → 第 11 章《`ThreadLocal`》
+**下一章** → [第 11 章 · ThreadLocal](11-ThreadLocal.md)

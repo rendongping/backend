@@ -571,4 +571,4 @@ SELECT * FROM t_order o JOIN t_user u ON u.id = o.user_id WHERE u.city = '北京
 
 ---
 
-**下一章** → 第 7 章《事务与隔离级别》
+**下一章** → [第 7 章 · 事务与隔离级别](07-事务与隔离级别.md)

@@ -12,7 +12,7 @@
 |---|---|
 | 1. IoC 容器 `refresh()` 12 步 | 本卷第 3 章 |
 | 2. `@Conditional` 原理 | 本卷第 3 章 2.9 |
-| 3. `SPI` / `ServiceLoader` | 第 2 卷 |
+| 3. `SPI` / `ServiceLoader` | [专题 A 第 6 章](../专题A-工程化与语言进阶/06-反射与注解.md) |
 
 ---
 
@@ -1390,4 +1390,4 @@ Port 8080 was already in use.
 
 ---
 
-**下一章** → 第 11 章《RESTful 设计与接口规范》
+**下一章** → [第 11 章 · RESTful 设计与接口规范](11-RESTful设计与接口规范.md)

@@ -11,8 +11,8 @@
 | 问题 | 答不上就去看 |
 |---|---|
 | 1. Servlet / Filter 的生命周期 | 本卷第 1 章 |
-| 2. NIO 的 `Selector` / `Channel` / `Buffer` | 第 1 卷 IO |
-| 3. 线程池原理 | 第 5 卷第 9 章 |
+| 2. NIO 的 `Selector` / `Channel` / `Buffer` | [专题 A 第 5 章](../专题A-工程化与语言进阶/05-Java-IO与NIO.md) |
+| 3. 线程池原理 | 第 5 卷第 8 章 |
 | 4. 类加载的双亲委派 | 第 6 卷第 1 章 |
 
 ---
@@ -834,10 +834,10 @@ terminationGracePeriodSeconds: 40   # > timeout-per-shutdown-phase
 - 下一章：Spring IoC 容器与 Bean 生命周期
 - 《Tomcat 架构解析》
 - Tomcat 官方 `server.xml` 文档
-- 第 5 卷第 9 章：线程池
+- 第 5 卷第 8 章：线程池
 - 第 6 卷第 1 章：类加载与双亲委派
 - 第 6 卷第 8 章：`jstack` / `arthas` 排查
 
 ---
 
-**下一章** → 第 03 章《Spring IoC 容器与 Bean 生命周期》
+**下一章** → [第 3 章 · Spring IoC 容器与 Bean 生命周期](03-Spring-IoC容器与Bean生命周期.md)

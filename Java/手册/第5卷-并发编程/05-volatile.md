@@ -506,4 +506,4 @@ int b = 2;   // 普通
 
 ---
 
-**下一章** → 第 6 章《JMM 与 happens-before》
+**下一章** → [第 6 章 · JMM 与 happens-before](06-JMM与happens-before.md)

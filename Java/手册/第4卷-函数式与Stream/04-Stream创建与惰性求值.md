@@ -323,4 +323,4 @@ try (Stream<String> lines = Files.lines(path)) {
 
 ---
 
-**下一章** → 第 5 章《中间操作详解》
+**下一章** → [第 5 章 · 中间操作详解](05-中间操作详解.md)

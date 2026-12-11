@@ -626,4 +626,4 @@ private volatile long value;   // volatile long 保证原子读写的可见性
 
 ---
 
-**下一章** → 第 7 章《`ReentrantLock` 与 AQS》
+**下一章** → [第 7 章 · ReentrantLock 与 AQS](07-ReentrantLock与AQS.md)

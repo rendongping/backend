@@ -1276,4 +1276,4 @@ WHERE amount <![CDATA[ < ]]> #{max}
 
 ---
 
-**下一章** → 第 07 章《MyBatis-Plus 实战》
+**下一章** → [第 7 章 · MyBatis-Plus 实战](07-MyBatis-Plus实战.md)

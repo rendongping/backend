@@ -10,7 +10,7 @@
 
 | 问题 | 答不上就去看 |
 |---|---|
-| 1. 反射 `Method.invoke` | 第 2 卷 |
+| 1. 反射 `Method.invoke` | [专题 A 第 6 章](../专题A-工程化与语言进阶/06-反射与注解.md) |
 | 2. Bean 生命周期（第 ⑧ 步生成代理） | 本卷第 3 章 |
 | 3. 字节码生成（了解即可） | —— |
 | 4. `@Transactional` 失效场景 | 第 8 卷第 8 章 |
@@ -1147,8 +1147,8 @@ public class Foo implements Serializable { }
 - Spring 官方文档「Aspect Oriented Programming」
 - 《Spring 揭秘》第 5 章
 - 第 8 卷第 8 章：Spring 事务（AOP 的最大应用）
-- 第 2 卷：反射与动态代理
+- [专题 A 第 6 章：反射、注解、动态代理与 SPI](../专题A-工程化与语言进阶/06-反射与注解.md)
 
 ---
 
-**下一章** → 第 06 章《Spring MVC 请求处理全链路》
+**下一章** → [第 6 章 · Spring MVC 请求处理全链路](06-Spring-MVC请求处理全链路.md)

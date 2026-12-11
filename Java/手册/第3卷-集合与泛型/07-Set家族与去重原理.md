@@ -308,4 +308,4 @@ Set.of("a", null);   // NullPointerException
 
 ---
 
-**下一章** → 第 8 章《迭代器与 `ConcurrentModificationException`》
+**下一章** → [第 8 章 · 迭代器与 `ConcurrentModificationException`](08-迭代器与ConcurrentModificationException.md)

@@ -359,4 +359,4 @@ Optional<String> o = Optional.ofNullable(null);   // 是 empty，不是「有值
 
 ---
 
-**下一章** → 第 9 章《JDK 21 语言新特性汇总》
+**下一章** → [第 9 章 · JDK 21 语言新特性汇总](09-JDK21语言新特性汇总.md)

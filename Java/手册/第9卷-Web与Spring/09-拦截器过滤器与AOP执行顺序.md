@@ -1384,4 +1384,4 @@ public boolean preHandle(HttpServletRequest req, ...) {
 
 ---
 
-**下一章** → 第 10 章《Spring Boot 自动配置与启动流程》
+**下一章** → [第 10 章 · Spring Boot 自动配置与启动流程](10-Spring-Boot自动配置与启动流程.md)

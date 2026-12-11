@@ -1229,4 +1229,4 @@ redis.opsForValue().set("order:1001", json, Duration.ofMinutes(30));
 
 ---
 
-**下一章** → 第 02 章《Redis 线程模型与持久化》
+**下一章** → [第 2 章 · Redis 线程模型与持久化](02-Redis线程模型与持久化.md)
